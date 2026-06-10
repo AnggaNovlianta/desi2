@@ -1,0 +1,6 @@
+{
+  "name": "DESI",
+  "description": "Delegasi Elektronik & Sekretariat Interaktif DPRD Kota Prabumulih",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Sophisticated diagonal shadow casting for Material design feel -->
+    <path
+        android:fillColor="#15000000"
+        android:pathData="M30,44 L78,44 L54,24 L30,44 Z M26,70 L82,70 L82,78 L26,78 Z" />
+
+    <!-- Majestic Pillar Columns (Gold Amber) -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M36,44 L40,44 L40,70 L36,70 Z M52,44 L56,44 L56,70 L52,70 Z M68,44 L72,44 L72,70 L68,70 Z" />
+
+    <!-- Triangle Roof / Pediment of Assembly (Gold Amber) -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M30,44 L78,44 L54,24 Z" />
+
+    <!-- Base / Foundation Stairs (Gold Amber) -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M26,70 L82,70 L82,74 L26,74 Z M20,74 L88,74 L88,78 L20,78 Z" />
+
+    <!-- Circular Star Accent above Pediment representing electronic delegation -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M54,12 L56,16 L60,16 L57,18 L58,22 L54,20 L50,22 L51,18 L48,16 L52,16 Z" />
+</vector>
